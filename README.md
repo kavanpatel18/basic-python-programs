@@ -1,33 +1,19 @@
-<h1 align="center">Basic Python Programs</h1>
+# 🐍 Basic Python Programs
 
-<div align="center">
-  ![Python](https://img.shields.io/badge/Python-informational?style=flat&logo=python&logoColor=white) 
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-## 📌 Description
-A modern, well-structured repository for Basic Python Programs. 
-This project focuses on writing clean, efficient, and well-organized code.
+A comprehensive collection of core Python scripts demonstrating fundamental programmatic structures, algorithms, and data handling techniques. Excellent for understanding the underlying mechanics of Python without relying on heavy external libraries.
 
-## 🚀 Getting Started
+## 🗂️ Topics Covered
+- **Data Structures**: Dictionaries, Tuples, Sets, and List manipulation.
+- **Mathematical Algorithms**: Prime validation, surface area calculations, temperature conversions, and arithmetic logic.
+- **String Manipulation**: Character frequency, anagram validation, Caesar ciphers, and string slicing.
+- **System Utilities**: File handling, password validation, and automated random password generation.
 
-### Prerequisites
-Make sure you have the required environment installed for the primary language:
-- Python
-
-### Installation
-Clone the repository:
+## 🚀 Usage
+Execute any of the `.py` files locally to test their interactive CLI inputs:
 ```bash
-git clone https://github.com/kavanpatel18/basic-python-programs.git
-cd basic-python-programs
+python 1._surface_area.py
+# Enter side one dimension: 2
+# ...
 ```
-
-## 📂 Repository Structure
-*The file structure is organized for clarity and best practices.*
-
-## 🤝 Contributing
-Contributions, issues, and feature requests are welcome!
-
-<div align="center">
-  <br/>
-  <b>Made with ❤️ by Kavan Patel</b>
-</div>
